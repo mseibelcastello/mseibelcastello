@@ -9,7 +9,7 @@ Trabajo con robótica, modelado 3D y desarrollo de apps.
 
 <div align="center">
 
-<img src="./divider.svg" width="100%" alt=""/>
+<img src="./divider-neon.svg" width="100%" alt=""/>
 
 </div>
 
@@ -30,7 +30,7 @@ Trabajo con robótica, modelado 3D y desarrollo de apps.
 
 <div align="center">
 
-<img src="./divider.svg" width="100%" alt=""/>
+<img src="./divider-neon.svg" width="100%" alt=""/>
 
 </div>
 
