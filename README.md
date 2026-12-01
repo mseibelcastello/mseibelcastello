@@ -1,30 +1,38 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Mica — casi analista programadora"/>
+<img src="./header.svg" width="100%" alt="mseibelcastello — casi analista programadora"/>
 
 </div>
 
+Estudio Ingeniería en Sistemas en la UNLPam.
+Trabajo con robótica, modelado 3D y desarrollo de apps.
+
+<div align="center">
+
+<img src="./divider.svg" width="100%" alt=""/>
+
+</div>
+
+## Proyectos
+
+<div align="center">
+
+<a href="https://github.com/mseibelcastello/App-tp2"><img src="./cards/app-tp2.svg" width="48%" alt="Michi Volador"/></a>
+<a href="https://github.com/mseibelcastello/convenios_unlpam"><img src="./cards/convenios.svg" width="48%" alt="Convenios UNLPam"/></a>
 <br>
-
-## Sobre mí
-
-Estudiante de Ingeniería en Sistemas y Analista Programador en la Universidad Nacional de La Pampa (UNLPam).
-
-Integrante del grupo de Robótica Aplicada de la Facultad de Ingeniería desde 2023, donde trabajo en modelado 3D y desarrollo de prototipos con sensores y microcontroladores.
-
-Dirigí MEIK (2023-2025), un proyecto de tecnología y fabricación digital incubado en el Polo Científico Tecnológico de La Pampa (CITIA), en General Pico. Realizo además diseño técnico freelance y, desde 2026, acompaño a estudiantes ingresantes de la Facultad.
-
-En este perfil comparto trabajos académicos y proyectos propios.
-
+<a href="https://github.com/mseibelcastello/AlertaTemprana"><img src="./cards/alerta.svg" width="48%" alt="Alerta Temprana"/></a>
+<a href="https://github.com/mseibelcastello/moviles"><img src="./cards/moviles.svg" width="48%" alt="Móviles"/></a>
 <br>
+<a href="https://github.com/mseibelcastello/aydsii"><img src="./cards/aydsii.svg" width="48%" alt="aydsii"/></a>
+<a href="https://github.com/mseibelcastello?tab=repositories"><img src="./cards/todos.svg" width="48%" alt="Ver todos los repositorios"/></a>
 
-## Formación
+</div>
 
-- **Ingeniería en Sistemas** · UNLPam · en curso
-- **Analista Programador** · UNLPam · en curso
-- **Inteligencia Artificial y Ciencia de Datos** · curso de 32 horas, Facultad de Ingeniería (UNLPam), 2025
+<div align="center">
 
-<br>
+<img src="./divider.svg" width="100%" alt=""/>
+
+</div>
 
 ## Stack
 
@@ -37,28 +45,6 @@ En este perfil comparto trabajos académicos y proyectos propios.
 <img src="https://img.shields.io/badge/TypeScript-16131A?style=flat-square&logo=typescript&logoColor=F48FB1" alt="TypeScript" height="30"/>&nbsp;&nbsp;&nbsp;
 <img src="https://img.shields.io/badge/HTML5-16131A?style=flat-square&logo=html5&logoColor=F48FB1" alt="HTML5" height="30"/>&nbsp;&nbsp;&nbsp;
 <img src="https://img.shields.io/badge/Git-16131A?style=flat-square&logo=git&logoColor=F48FB1" alt="Git" height="30"/>
-
-</div>
-
-<br>
-
-## Proyectos
-
-| Proyecto | Qué es | Tecnología |
-|---|---|---|
-| [**App-tp2 · Michi Volador**](https://github.com/mseibelcastello/App-tp2) | Juego móvil para el TP2 de Laboratorio Orientado a Aplicaciones Móviles | ![Dart](https://img.shields.io/badge/Dart-16131A?style=flat-square&logo=dart&logoColor=F48FB1) |
-| [**convenios_unlpam**](https://github.com/mseibelcastello/convenios_unlpam) | Sistema de gestión de convenios de la UNLPam: backend, web y mobile | ![TypeScript](https://img.shields.io/badge/TypeScript-16131A?style=flat-square&logo=typescript&logoColor=F48FB1) |
-| [**AlertaTemprana**](https://github.com/mseibelcastello/AlertaTemprana) | Proyecto web | ![HTML](https://img.shields.io/badge/HTML-16131A?style=flat-square&logo=html5&logoColor=F48FB1) |
-| [**moviles**](https://github.com/mseibelcastello/moviles) | Prácticas de desarrollo móvil | ![Kotlin](https://img.shields.io/badge/Kotlin-16131A?style=flat-square&logo=kotlin&logoColor=F48FB1) |
-| [**aydsii**](https://github.com/mseibelcastello/aydsii) | Trabajos de Análisis y Diseño de Sistemas | ![Java](https://img.shields.io/badge/Java-16131A?style=flat-square&logo=openjdk&logoColor=F48FB1) |
-
-<br>
-
-## Lenguajes
-
-<div align="center">
-
-<img src="./lenguajes.svg" width="100%" alt="Lenguajes más usados"/>
 
 </div>
 

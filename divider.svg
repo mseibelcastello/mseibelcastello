@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" role="presentation">
+<style>.p{stroke-dasharray:45 955;animation:m 4.5s linear infinite}@keyframes m{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path d="M0 14 H260 L274 4 H430 L444 14 H560 L572 24 H700 L712 14 H900" pathLength="1000" fill="none" stroke="#F48FB1" stroke-opacity=".28" stroke-width="1.2" stroke-linejoin="round"/>
+<circle cx="260" cy="14" r="2.6" fill="#F48FB1" fill-opacity=".55"/><circle cx="430" cy="4" r="2.6" fill="#F48FB1" fill-opacity=".55"/><circle cx="560" cy="14" r="2.6" fill="#F48FB1" fill-opacity=".55"/><circle cx="700" cy="24" r="2.6" fill="#F48FB1" fill-opacity=".55"/><circle cx="712" cy="14" r="2.6" fill="#F48FB1" fill-opacity=".55"/>
+<path class="p" d="M0 14 H260 L274 4 H430 L444 14 H560 L572 24 H700 L712 14 H900" pathLength="1000" fill="none" stroke="#F48FB1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
