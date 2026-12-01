@@ -50,6 +50,17 @@ Trabajo con robótica, modelado 3D y desarrollo de apps.
 
 <br>
 
+## Actividad
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mseibelcastello/mseibelcastello/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/mseibelcastello/mseibelcastello/output/snake.svg" width="100%" alt="Serpiente recorriendo mis contribuciones"/>
+</picture>
+
+</div>
+
 ## Contacto
 
 <div align="center">
