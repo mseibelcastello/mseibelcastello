@@ -2,9 +2,9 @@
 <defs>
   <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0">
     <stop offset="0" class="e" stop-opacity="0"/>
-    <stop offset=".12" class="e" stop-opacity=".85"/>
+    <stop offset=".18" class="e" stop-opacity=".75"/>
     <stop offset=".5" class="c" stop-opacity="1"/>
-    <stop offset=".88" class="e" stop-opacity=".85"/>
+    <stop offset=".82" class="e" stop-opacity=".75"/>
     <stop offset="1" class="e" stop-opacity="0"/>
   </linearGradient>
   <filter id="glow" filterUnits="userSpaceOnUse" x="0" y="-8" width="900" height="40"><feGaussianBlur stdDeviation="4"/></filter>
@@ -13,22 +13,22 @@
 <style>
   .e{stop-color:#D81B7A}.c{stop-color:#E8409A}.m{fill:#E8409A}.k{fill:#fff}
   @media (prefers-color-scheme:dark){.e{stop-color:#FF5FA8}.c{stop-color:#FF8EC4}.m{fill:#FF8EC4}.k{fill:#FFE3F0}}
-  .h{transform-origin:450px 12px;animation:beat 3.8s cubic-bezier(.3,0,.2,1) infinite}
-  .d{transform-origin:450px 12px;animation:dot 3.8s cubic-bezier(.3,0,.2,1) infinite}
+  .h{transform-origin:450px 12px;animation:beat 5s ease-in-out infinite}
+  .d{transform-origin:450px 12px;animation:dot 5s ease-in-out infinite}
   /* doble latido: lub-dub y pausa */
   @keyframes beat{
-    0%{transform:scaleX(.08);opacity:.45}
-    10%{transform:scaleX(1);opacity:1}
-    22%{transform:scaleX(.28);opacity:.6}
-    33%{transform:scaleX(.82);opacity:.95}
-    60%,100%{transform:scaleX(.08);opacity:.45}
+    0%{transform:scaleX(.74);opacity:.7}
+    14%{transform:scaleX(1);opacity:1}
+    28%{transform:scaleX(.82);opacity:.8}
+    42%{transform:scaleX(.96);opacity:.95}
+    65%,100%{transform:scaleX(.74);opacity:.7}
   }
   @keyframes dot{
-    0%{transform:scale(.8)}
-    10%{transform:scale(2.1)}
-    22%{transform:scale(1)}
-    33%{transform:scale(1.7)}
-    60%,100%{transform:scale(.8)}
+    0%{transform:scale(1)}
+    14%{transform:scale(1.35)}
+    28%{transform:scale(1.05)}
+    42%{transform:scale(1.25)}
+    65%,100%{transform:scale(1)}
   }
   @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
