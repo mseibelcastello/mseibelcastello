@@ -2,9 +2,9 @@
 <defs>
   <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0">
     <stop offset="0" class="e" stop-opacity="0"/>
-    <stop offset=".22" class="e" stop-opacity=".7"/>
+    <stop offset=".12" class="e" stop-opacity=".85"/>
     <stop offset=".5" class="c" stop-opacity="1"/>
-    <stop offset=".78" class="e" stop-opacity=".7"/>
+    <stop offset=".88" class="e" stop-opacity=".85"/>
     <stop offset="1" class="e" stop-opacity="0"/>
   </linearGradient>
   <filter id="glow" filterUnits="userSpaceOnUse" x="0" y="-8" width="900" height="40"><feGaussianBlur stdDeviation="4"/></filter>
@@ -17,18 +17,18 @@
   .d{transform-origin:450px 12px;animation:dot 3.8s cubic-bezier(.3,0,.2,1) infinite}
   /* doble latido: lub-dub y pausa */
   @keyframes beat{
-    0%{transform:scaleX(.42);opacity:.55}
-    11%{transform:scaleX(1);opacity:1}
-    21%{transform:scaleX(.66);opacity:.8}
-    33%{transform:scaleX(.92);opacity:.95}
-    58%,100%{transform:scaleX(.42);opacity:.55}
+    0%{transform:scaleX(.08);opacity:.45}
+    10%{transform:scaleX(1);opacity:1}
+    22%{transform:scaleX(.28);opacity:.6}
+    33%{transform:scaleX(.82);opacity:.95}
+    60%,100%{transform:scaleX(.08);opacity:.45}
   }
   @keyframes dot{
-    0%{transform:scale(1)}
-    11%{transform:scale(1.7)}
-    21%{transform:scale(1.1)}
-    33%{transform:scale(1.5)}
-    58%,100%{transform:scale(1)}
+    0%{transform:scale(.8)}
+    10%{transform:scale(2.1)}
+    22%{transform:scale(1)}
+    33%{transform:scale(1.7)}
+    60%,100%{transform:scale(.8)}
   }
   @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
