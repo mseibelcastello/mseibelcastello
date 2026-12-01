@@ -30,13 +30,13 @@ En este perfil comparto trabajos académicos y proyectos propios.
 
 <div align="center">
 
-![Flutter](https://img.shields.io/badge/Flutter-16131A?style=flat-square&logo=flutter&logoColor=F48FB1)
-![Dart](https://img.shields.io/badge/Dart-16131A?style=flat-square&logo=dart&logoColor=F48FB1)
-![Kotlin](https://img.shields.io/badge/Kotlin-16131A?style=flat-square&logo=kotlin&logoColor=F48FB1)
-![Java](https://img.shields.io/badge/Java-16131A?style=flat-square&logo=openjdk&logoColor=F48FB1)
-![TypeScript](https://img.shields.io/badge/TypeScript-16131A?style=flat-square&logo=typescript&logoColor=F48FB1)
-![HTML5](https://img.shields.io/badge/HTML5-16131A?style=flat-square&logo=html5&logoColor=F48FB1)
-![Git](https://img.shields.io/badge/Git-16131A?style=flat-square&logo=git&logoColor=F48FB1)
+<img src="https://img.shields.io/badge/Flutter-16131A?style=flat-square&logo=flutter&logoColor=F48FB1" alt="Flutter" height="30"/>&nbsp;&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/Dart-16131A?style=flat-square&logo=dart&logoColor=F48FB1" alt="Dart" height="30"/>&nbsp;&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/Kotlin-16131A?style=flat-square&logo=kotlin&logoColor=F48FB1" alt="Kotlin" height="30"/>&nbsp;&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/Java-16131A?style=flat-square&logo=openjdk&logoColor=F48FB1" alt="Java" height="30"/>&nbsp;&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/TypeScript-16131A?style=flat-square&logo=typescript&logoColor=F48FB1" alt="TypeScript" height="30"/>&nbsp;&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/HTML5-16131A?style=flat-square&logo=html5&logoColor=F48FB1" alt="HTML5" height="30"/>&nbsp;&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/Git-16131A?style=flat-square&logo=git&logoColor=F48FB1" alt="Git" height="30"/>
 
 </div>
 
@@ -68,8 +68,8 @@ En este perfil comparto trabajos académicos y proyectos propios.
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-16131A?style=flat-square)](https://www.linkedin.com/in/micaela-seibel-castello/)
-[![Email](https://img.shields.io/badge/Email-16131A?style=flat-square)](mailto:mseibelcastello@gmail.com)
+<a href="https://www.linkedin.com/in/micaela-seibel-castello/"><img src="https://img.shields.io/badge/LinkedIn-16131A?style=flat-square" alt="LinkedIn" height="32"/></a>&nbsp;&nbsp;
+<a href="mailto:mseibelcastello@gmail.com"><img src="https://img.shields.io/badge/Email-16131A?style=flat-square" alt="Email" height="32"/></a>
 
 </div>
 
