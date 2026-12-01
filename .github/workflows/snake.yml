@@ -20,17 +20,6 @@ jobs:
           outputs: |
             dist/snake.svg?color_snake=%23F48FB1&color_dots=%23EFE6EC,%23F8D5E3,%23F3A9C8,%23EC7DAB,%23D6457F
             dist/snake-dark.svg?color_snake=%23F48FB1&color_dots=%231F1B24,%23472038,%23702C55,%23A53D7C,%23F48FB1
-      - name: Ralentizar la serpiente
-        run: |
-          python3 - <<'PY'
-          import glob, re
-          FACTOR = 2.5  # 1 = velocidad original; mayor = más lenta
-          for path in glob.glob("dist/*.svg"):
-              s = open(path).read()
-              s = re.sub(r"(animation(?:-duration|-delay)?\s*:[^;}]*?)(-?[\d.]+)ms",
-                         lambda m: f"{m.group(1)}{float(m.group(2)) * FACTOR:g}ms", s)
-              open(path, "w").write(s)
-          PY
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
