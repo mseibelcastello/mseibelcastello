@@ -23,7 +23,7 @@ Trabajo con robótica, modelado 3D y desarrollo de apps.
 <a href="https://github.com/mseibelcastello/AlertaTemprana"><img src="./cards/alerta.svg" width="48%" alt="Alerta Temprana"/></a>
 <a href="https://github.com/mseibelcastello/moviles"><img src="./cards/moviles.svg" width="48%" alt="Móviles"/></a>
 <br>
-<a href="https://github.com/mseibelcastello/aydsii"><img src="./cards/aydsii.svg" width="48%" alt="aydsii"/></a>
+<a href="https://github.com/mseibelcastello/G7_verdegreenMarket"><img src="./cards/verdegreen.svg" width="48%" alt="VerdeGreen Market"/></a>
 <a href="https://github.com/mseibelcastello?tab=repositories"><img src="./cards/todos.svg" width="48%" alt="Ver todos los repositorios"/></a>
 
 </div>
