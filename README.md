@@ -21,7 +21,7 @@ Trabajo con robótica, modelado 3D y desarrollo de apps.
 <a href="https://github.com/mseibelcastello/convenios_unlpam"><img src="./cards/convenios.svg" width="48%" alt="Convenios UNLPam"/></a>
 <br>
 <a href="https://github.com/mseibelcastello/AlertaTemprana"><img src="./cards/alerta.svg" width="48%" alt="Alerta Temprana"/></a>
-<a href="https://github.com/mseibelcastello/moviles"><img src="./cards/moviles.svg" width="48%" alt="Móviles"/></a>
+<a href="https://github.com/mseibelcastello/proyecto_pipo"><img src="./cards/pipo.svg" width="48%" alt="Pipo"/></a>
 <br>
 <a href="https://github.com/mseibelcastello/G7_verdegreenMarket"><img src="./cards/verdegreen.svg" width="48%" alt="VerdeGreen Market"/></a>
 <a href="https://github.com/mseibelcastello?tab=repositories"><img src="./cards/todos.svg" width="48%" alt="Ver todos los repositorios"/></a>
