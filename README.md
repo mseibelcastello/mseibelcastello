@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="mseibelcastello — analista programadora"/>
+<img src="./header-analista.svg" width="100%" alt="mseibelcastello — analista programadora"/>
 
 </div>
 
-Estudio Ingeniería en Sistemas en la UNLPam.
+Soy Analista Programadora y estudiante de Ingeniería en Sistemas en la UNLPam.
 Trabajo con robótica, modelado 3D y desarrollo de apps.
 
 <div align="center">
