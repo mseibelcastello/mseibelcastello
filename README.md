@@ -5,7 +5,7 @@
 </div>
 
 Soy Analista Programadora y estudiante de Ingeniería en Sistemas en la UNLPam.
-Trabajo con robótica, modelado 3D y desarrollo de apps.
+Trabajo con robótica, modelado 3D y desarrollo de software a medida.
 
 <div align="center">
 
