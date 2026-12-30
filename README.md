@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="mseibelcastello — casi analista programadora"/>
+<img src="./header.svg" width="100%" alt="mseibelcastello — analista programadora"/>
 
 </div>
 
